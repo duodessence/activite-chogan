@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duo d'Essence – Activité Chogan</title>
+<meta name="theme-color" content="#1F3D2B">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: élégant et rassurant, même style que « Ta mallette autofinancée »
+   IDEA: le livret Duo d'Essence, chapitres alternés blanc / crème
+   PICTURE: le logo en tête, les chiffres clés en grand
+   COLOUR and TYPE: vert #1F3D2B, or #C9A24A, crème #FBF7EE ; Cormorant Garamond + Montserrat
+   LAYOUT: sections pleine largeur, contenu 1120px, grilles qui passent en une colonne sur téléphone */
+:root{color-scheme:light;--bg:#FBF7EE;--white:#FFFFFF;--ink:#2E2A22;--soft:#4A4436;--mute:#5A5345;--green:#1F3D2B;--gold:#C9A24A;--goldt:#8A6420;--goldi:#9A7024;--line:#EADFC4;--line2:#E2D3AA;--sand:#F5EDD8;--sand2:#F3EAD3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Montserrat',system-ui,sans-serif;overflow-x:clip}
+h1,h2,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin:0;line-height:1.05;text-wrap:balance}
+p{margin:0}
+.in{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{background:var(--white);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:12px}
+nav img{height:52px;width:auto;display:block}
+nav .links{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+nav a{color:var(--green);text-decoration:none}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--goldt);font-weight:600}
+.eyebrow::before,.center .eyebrow::after{content:"";width:32px;height:1px;background:var(--gold)}
+.center{text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center}
+.center p{max-width:620px;color:var(--soft)}
+h2{font-size:clamp(34px,4.4vw,50px)}
+header{background:linear-gradient(180deg,var(--sand) 0%,var(--bg) 100%)}
+header .in{padding-block:clamp(48px,7vw,80px);display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hl{flex:1 1 460px;max-width:760px;display:flex;flex-direction:column;gap:22px}
+h1{font-size:clamp(44px,6vw,74px);line-height:1.02}
+h1 em{color:var(--goldi)}
+.lead{font-size:19px;max-width:540px;color:var(--soft)}
+.lead strong{color:var(--green);font-weight:600}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.p{background:var(--green);color:var(--bg)}
+.btn.s{color:var(--green);border:1.5px solid var(--gold)}
+.figs{display:flex;flex-wrap:wrap;row-gap:16px;border-top:1px solid var(--line2);padding-top:22px;margin-top:4px}
+.figs div{flex:1 1 110px;padding:0 16px;border-left:1px solid var(--line2)}
+.figs div:first-child{padding-left:0;border-left:0}
+.figs b{display:block;font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:600;line-height:1;color:var(--green)}
+.figs span{display:block;font-size:13px;color:var(--mute);margin-top:6px}
+.hr{flex:1 1 380px;display:flex;justify-content:center}
+.logo-card{background:#FEFEFE;border-radius:20px;padding:20px;box-shadow:0 30px 60px -20px rgba(46,42,34,.3);max-width:420px;width:100%}
+.logo-card img{width:100%;height:auto;display:block}
+section{padding-block:clamp(56px,8vw,96px)}
+section.w{background:var(--white);border-block:1px solid var(--line)}
+.stack{display:flex;flex-direction:column;gap:44px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;list-style:none;padding:0;margin:0}
+.chips li{background:var(--white);border:1px solid var(--line2);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:500;color:var(--green)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--white)}
+.row>div{padding:30px 26px;display:flex;flex-direction:column;gap:6px;border-right:1px solid var(--line)}
+.row>div:last-child{border-right:0;background:var(--bg)}
+.lbl{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--goldt);font-weight:600}
+.big{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:600;line-height:1.05;margin-top:8px}
+.row strong{font-weight:600;color:var(--green)}
+.row small{font-size:14px;color:var(--mute)}
+.checks{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.checks li{padding:16px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:flex-start;color:var(--soft)}
+.checks li svg{flex:none;margin-top:3px}
+.checks strong{color:var(--ink);font-weight:600}
+.two{display:flex;flex-wrap:wrap;gap:32px;align-items:stretch}
+.two>*{flex:1 1 420px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:32px 30px;display:flex;flex-direction:column;gap:12px}
+.card h3{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:600;margin:0;line-height:1.1}
+.card p{color:var(--soft)}
+.ex{background:var(--sand);border-radius:10px;padding:12px 16px;font-size:15px}
+.ex strong{color:var(--green)}
+.res{background:var(--green);color:var(--bg);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.res .lbl{color:#E8CF8C}
+.res .serif{font-size:34px;line-height:1.12}
+.res p{color:#DCE5D2;font-size:15px}
+.calc{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.calc div{text-align:center}
+.calc b{display:block;font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:600;line-height:1}
+.calc b.g{color:#E8CF8C}
+.calc span{font-size:13px;color:#DCE5D2}
+.calc i{font-style:normal;font-family:'Cormorant Garamond',serif;font-size:34px;color:#E8CF8C}
+.green{background:var(--green);color:var(--bg)}
+.green .eyebrow{color:#E8CF8C}.green .eyebrow::before,.green .eyebrow::after{background:#E8CF8C}
+.green .center p{color:#DCE5D2}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
+.steps li{display:flex;flex-direction:column;gap:10px;padding-top:22px;border-top:2px solid #E8CF8C}
+.steps strong{font-size:17px;font-weight:600}
+.steps span{font-size:14.5px;color:#DCE5D2}
+.kit{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.kit b{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:700;color:var(--green);line-height:1}
+.kit span{font-size:16px;color:var(--mute)}
+.quote{background:var(--sand);border:1px solid var(--line2);border-radius:20px;padding:56px 32px;text-align:center;display:flex;flex-direction:column;gap:18px;align-items:center}
+.quote .lst{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;width:100%;max-width:880px}
+.quote .lst b{display:block;font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;color:var(--green);line-height:1.1}
+.quote .lst span{font-size:14px;color:var(--mute)}
+.rule{width:48px;height:1px;background:var(--gold)}
+footer{background:var(--white);border-top:1px solid var(--line)}
+footer .in{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-block:28px}
+footer img{height:56px;width:auto;display:block}
+footer p{font-size:12px;color:#6B6455}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+.hl{animation:up .9s ease-out both}@keyframes up{from{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){.hl{animation:none}html{scroll-behavior:auto}}
+@media(max-width:600px){nav .in{justify-content:center}nav .links{justify-content:center;gap:14px;font-size:12px}
+.row>div{border-right:0;border-bottom:1px solid var(--line)}.row>div:last-child{border-bottom:0}
+.two>*{flex-basis:100%}.quote .lst{grid-template-columns:minmax(0,1fr)}.card,.res{padding:26px 22px}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+<img src="logo.png" alt="Duo d'Essence, parfums et cosmétiques">
+<div class="links"><a href="#entreprise">L'entreprise</a><a href="#ventes">Tes gains</a><a href="#demarrer">Démarrer</a></div>
+</div></nav>
+
+<header><div class="in">
+<div class="hl">
+<div class="eyebrow">Récapitulatif de la présentation</div>
+<h1>L'opportunité <em>Chogan</em>.</h1>
+<p class="lead">Tout ce qu'il faut retenir pour lancer ton activité : l'entreprise, <strong>ta rémunération</strong>, ton statut et comment démarrer.</p>
+<div class="btns"><a class="btn p" href="#ventes">Voir la rémunération</a><a class="btn s" href="#demarrer">Pour démarrer</a></div>
+<div class="figs">
+<div><b>50 %</b><span>de bénéfice sur tes ventes</span></div>
+<div><b>100 %</b><span>des points de ton équipe</span></div>
+<div><b>0</b><span>minimum de commande</span></div>
+</div>
+</div>
+</div></header>
+
+<section class="w" id="entreprise"><div class="in stack">
+<div class="center">
+<div class="eyebrow">L'entreprise et les produits</div>
+<h2>Une maison italienne, des produits de qualité</h2>
+<p>Société italienne créée en 2013, présente en France depuis 2019, spécialisée en marketing relationnel. Elle conçoit elle-même ses produits et ses packagings.</p>
+</div>
+<div class="row">
+<div><div class="lbl">Création</div><div class="big">2013</div><strong>en Italie</strong></div>
+<div><div class="lbl">En France</div><div class="big">2019</div><strong>depuis</strong></div>
+<div><div class="lbl">Catalogue</div><div class="big">4 000</div><strong>références</strong></div>
+<div><div class="lbl">Engagement</div><div class="big">90 %</div><strong>écoresponsables</strong></div>
+</div>
+<div class="center" style="gap:18px">
+<div class="lbl">8 gammes</div>
+<ul class="chips"><li>Parfums inspirés de grandes marques</li><li>Cosmétiques</li><li>Make-up</li><li>Entretien</li><li>Compléments alimentaires</li><li>Huiles</li><li>Lunettes</li><li>Parfums d'ambiance</li></ul>
+</div>
+<ul class="checks" style="max-width:820px;margin:0 auto;width:100%">
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>90 % de produits <strong>écoresponsables, vegans, non testés sur les animaux</strong> et dermatologiquement testés</span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Produits d'entretien <strong>certifiés HACCP</strong> (particuliers et professionnels)</span></li>
+</ul>
+</div></section>
+
+<section id="ventes"><div class="in stack">
+<div class="center">
+<div class="eyebrow">Rémunération sur tes ventes</div>
+<h2>Tu gagnes dès ta première vente</h2>
+<p>Aucun minimum de commande.</p>
+</div>
+<div class="row">
+<div><div class="lbl">Parfums, cosmétiques…</div><div class="big">50 %</div><strong>de bénéfice</strong><small>sur 80 % du catalogue</small></div>
+<div><div class="lbl">Entretien, compléments</div><div class="big">30 %</div><strong>de bénéfice</strong><small>sur les 20 % restants</small></div>
+<div><div class="lbl">Commande</div><div class="big">0</div><strong>minimum</strong><small>tu commandes quand tu veux</small></div>
+</div>
+<div class="two">
+<div class="card">
+<div class="lbl">Façon 1</div>
+<h3>En direct, sans stock</h3>
+<p>Tu présentes le catalogue et les échantillons, le client paie d'avance, tu commandes au tarif consultant et tu gardes la différence tout de suite.</p>
+<div class="ex">Exemple : parfum vendu 35 € = <strong>17,50 € pour toi</strong></div>
+</div>
+<div class="card">
+<div class="lbl">Façon 2</div>
+<h3>En ligne</h3>
+<p>Tu partages ton lien boutique personnalisé (réseaux, flyers…). Chogan gère commande et livraison, puis te verse ta commission à la fin du mois, sans frais.</p>
+</div>
+</div>
+</div></section>
+
+<section class="w"><div class="in stack">
+<div class="center">
+<div class="eyebrow">Rémunération par primes</div>
+<h2>Ton équipe te fait grandir</h2>
+</div>
+<div class="two">
+<ul class="checks">
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Chaque commande génère des points : <strong>1 point = 1,20 €</strong> au tarif consultant (un parfum = environ 14 points)</span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Les points de tes filleuls et de leur équipe te remontent <strong>à 100 %, sans limite de niveaux</strong></span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Condition :</strong> 100 points personnels par mois pour débloquer les commissions d'équipe</span></li>
+</ul>
+<div class="res">
+<div class="lbl">Exemple</div>
+<div class="calc">
+<div><b>5</b><span>filleuls</span></div><i>×</i>
+<div><b>100</b><span>points</span></div><i>=</i>
+<div><b class="g">500</b><span>points pour toi</span></div>
+</div>
+<div class="serif">Le palier de prime à 4 % est validé</div>
+</div>
+</div>
+</div></section>
+
+<section class="green"><div class="in stack">
+<div class="center">
+<div class="eyebrow">Statut et cumul</div>
+<h2>Ton activité, à ton nom</h2>
+</div>
+<ol class="steps">
+<li><strong>Tu es indépendant(e)</strong><span>Tout ce que tu gagnes est pour toi, l'équipe ne prélève rien.</span></li>
+<li><strong>VDI ou auto-entrepreneur</strong><span>Inscription obligatoire via le site de l'INPI : gratuit, environ 48 h.</span></li>
+<li><strong>Cumul avec France Travail</strong><span>Possible, à condition de maintenir tes déclarations mensuelles.</span></li>
+</ol>
+</div></section>
+
+<section id="demarrer"><div class="in">
+<div class="two" style="align-items:center;gap:56px">
+<div class="stack" style="gap:20px">
+<div class="eyebrow">Pour démarrer</div>
+<h2>Le kit de démarrage</h2>
+<div class="kit"><b>159,90 €</b><span>ou 3 × 53,30 € sans frais</span></div>
+<ul class="checks">
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Mallette complète</strong> : 143 échantillons</span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Les 8 catalogues</strong> physiques</span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>10 parfums vendus</strong> suffisent à rembourser le kit</span></li>
+</ul>
+</div>
+<div class="res">
+<div class="lbl">Bon à savoir</div>
+<div class="serif">10 parfums vendus et ton kit est remboursé</div>
+<p>Avec 17,50 € gagnés par parfum vendu 35 €, tes 10 premières ventes couvrent ton kit.</p>
+</div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="in">
+<div class="quote">
+<div class="lst">
+<div><b>100 % gratuit</b><span>Formations et accompagnement</span></div>
+<div><b>Aucun engagement</b><span>Ni frais de résiliation</span></div>
+<div><b>En toute liberté</b><span>Compte inactif après 6 mois sans commande</span></div>
+</div>
+<span class="rule"></span>
+<p style="color:var(--soft);max-width:560px">Une question ? Parles-en à la personne qui t'a présenté l'opportunité, elle t'accompagne à chaque étape.</p>
+</div>
+</div></section>
+
+<footer><div class="in">
+<img src="logo.png" alt="Duo d'Essence">
+<p>Récapitulatif de la présentation Opportunité Chogan</p>
+</div></footer>
+
+</body>
+</html>
