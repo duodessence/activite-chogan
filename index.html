@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Duo d'Essence – Activité Chogan</title>
 <meta name="theme-color" content="#1F3D2B">
-<link rel="icon" href="logo.png">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -107,12 +109,14 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 @media(max-width:600px){nav .in{justify-content:center}nav .links{justify-content:center;gap:14px;font-size:12px}
 .row>div{border-right:0;border-bottom:1px solid var(--line)}.row>div:last-child{border-bottom:0}
 .two>*{flex-basis:100%}.quote .lst{grid-template-columns:minmax(0,1fr)}.card,.res{padding:26px 22px}}
+.cplink{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--gold);background:var(--green);color:var(--bg);border-radius:999px;padding:8px 16px;font:600 13px Montserrat,sans-serif;cursor:pointer}
 </style>
 </head>
 <body>
 
 <nav><div class="in">
 <img src="logo.png" alt="Duo d'Essence, parfums et cosmétiques">
+<button class="cplink" id="cplink" type="button">🔗 Copier le lien</button>
 <div class="links"><a href="#entreprise">L'entreprise</a><a href="#ventes">Tes gains</a><a href="#demarrer">Démarrer</a></div>
 </div></nav>
 
@@ -250,5 +254,11 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 <p>Récapitulatif de la présentation Opportunité Chogan</p>
 </div></footer>
 
+<script>
+(function(){var b=document.getElementById("cplink"),u="https://duodessence.github.io/activite-chogan/";
+b.onclick=function(){var ok=function(){b.textContent="✓ Lien copié";setTimeout(function(){b.textContent="🔗 Copier le lien"},2500)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,function(){f()})}else f();
+function f(){var t=document.createElement("textarea");t.value=u;document.body.appendChild(t);t.select();try{document.execCommand("copy");ok()}catch(e){prompt("Copie ce lien :",u)}t.remove()}};})();
+</script>
 </body>
 </html>
