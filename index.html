@@ -109,6 +109,12 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 @media(max-width:600px){nav .in{justify-content:center}nav .links{justify-content:center;gap:14px;font-size:12px}
 .row>div{border-right:0;border-bottom:1px solid var(--line)}.row>div:last-child{border-bottom:0}
 .two>*{flex-basis:100%}.quote .lst{grid-template-columns:minmax(0,1fr)}.card,.res{padding:26px 22px}}
+.tbl{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:15px}
+.tbl th,.tbl td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+.tbl th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--goldt);background:var(--sand2)}
+.tbl td b{color:var(--green)}.tbl tr:last-child td{border-bottom:0}.tbl .club td{background:var(--sand);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--goldt);font-weight:600}
+.tw{overflow-x:auto;border-radius:16px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
 .cplink{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--gold);background:var(--green);color:var(--bg);border-radius:999px;padding:8px 16px;font:600 13px Montserrat,sans-serif;cursor:pointer}
 </style>
 </head>
@@ -117,7 +123,7 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 <nav><div class="in">
 <img src="logo.png" alt="Duo d'Essence, parfums et cosmétiques">
 <button class="cplink" id="cplink" type="button">🔗 Copier le lien</button>
-<div class="links"><a href="#entreprise">L'entreprise</a><a href="#ventes">Tes gains</a><a href="#demarrer">Démarrer</a></div>
+<div class="links"><a href="#entreprise">L'entreprise</a><a href="#parfum">Le parfum</a><a href="#ventes">Tes gains</a><a href="#demarrer">Démarrer</a></div>
 </div></nav>
 
 <header><div class="in">
@@ -138,13 +144,14 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 <div class="center">
 <div class="eyebrow">L'entreprise et les produits</div>
 <h2>Une maison italienne, des produits de qualité</h2>
-<p>Société italienne créée en 2013, présente en France depuis 2019, spécialisée en marketing relationnel. Elle conçoit elle-même ses produits et ses packagings.</p>
+<p>Société italienne créée en 2013, présente en France depuis 2019, spécialisée en marketing relationnel (marketing de réseau). Elle conçoit elle-même ses produits et ses packagings.</p>
 </div>
 <div class="row">
 <div><div class="lbl">Création</div><div class="big">2013</div><strong>en Italie</strong></div>
 <div><div class="lbl">En France</div><div class="big">2019</div><strong>depuis</strong></div>
 <div><div class="lbl">Catalogue</div><div class="big">4 000</div><strong>références</strong></div>
 <div><div class="lbl">Engagement</div><div class="big">90 %</div><strong>écoresponsables</strong></div>
+<div><div class="lbl">Le réseau</div><div class="big">160 000</div><strong>consultants actifs</strong></div>
 </div>
 <div class="center" style="gap:18px">
 <div class="lbl">8 gammes</div>
@@ -153,7 +160,45 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 <ul class="checks" style="max-width:820px;margin:0 auto;width:100%">
 <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>90 % de produits <strong>écoresponsables, vegans, non testés sur les animaux</strong> et dermatologiquement testés</span></li>
 <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Produits d'entretien <strong>certifiés HACCP</strong> (particuliers et professionnels)</span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Des gammes <strong>naturelles, bio, vegan</strong>, sans paraben, non testées sur les animaux, avec des certifications reconnues (ICEA, Biocertificazioni…)</span></li>
 </ul>
+<div class="center" style="gap:18px">
+<div class="lbl">Des actifs de qualité dans les soins</div>
+<ul class="chips"><li>Aloe vera</li><li>Argan</li><li>Bave d'escargot</li><li>Huile de neem</li><li>Collagène</li><li>Lait d'ânesse</li><li>Charbon actif</li><li>Acide salicylique</li><li>Solaire</li></ul>
+</div>
+</div></section>
+
+<section id="parfum"><div class="in stack">
+<div class="center">
+<div class="eyebrow">Le parfum</div>
+<h2>Le coup de cœur des clients</h2>
+</div>
+<div class="three">
+<div class="card"><div class="lbl">Les mêmes essences</div><h3>Qu'en parfumerie</h3><p>Grâce à un contrat exclusif avec Sozio, la maison qui fabrique les recettes des grands parfums.</p></div>
+<div class="card"><div class="lbl">Qualité extrait de parfum</div><h3>Concentré à 30 %</h3><p>Plus intense et plus tenace qu'une eau de toilette ou une eau de parfum.</p></div>
+<div class="card"><div class="lbl">Le prix</div><h3>70 ml = 35 €</h3><p>3 à 4 fois moins cher qu'en parfumerie, pour la même odeur et une meilleure qualité.</p></div>
+</div>
+</div></section>
+
+<section class="w"><div class="in stack">
+<div class="center">
+<div class="eyebrow">Être distributeur</div>
+<h2>Une activité à ta façon</h2>
+</div>
+<div class="two">
+<ul class="checks">
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tu gères ton activité <strong>comme tu le souhaites</strong></span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tu y consacres <strong>le temps que tu veux</strong></span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Aucune obligation</strong> de chiffre d'affaires</span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Aucune gestion de stock</strong> ni d'argent avec la vente en ligne</span></li>
+</ul>
+<ul class="checks">
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tu choisis <strong>les gammes et les produits</strong> dont tu veux parler</span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Livraison dans plus de 50 pays</strong></span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tes propres produits <strong>de -30 % à -50 %</strong> pour ta consommation perso</span></li>
+<li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A7024" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Une <strong>équipe soudée</strong> qui t'accompagne</span></li>
+</ul>
+</div>
 </div></section>
 
 <section id="ventes"><div class="in stack">
@@ -205,6 +250,30 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 </div>
 </div></section>
 
+<section><div class="in stack">
+<div class="center">
+<div class="eyebrow">Le plan de rémunération</div>
+<h2>Les paliers</h2>
+<p>De 4 % à 30 % de primes grâce au développement de ton équipe, en plus de tes 30 à 50 % sur tes ventes. Revenus mensuels moyens constatés, donnés à titre indicatif.</p>
+</div>
+<div class="tw"><table class="tbl">
+<thead><tr><th>Palier</th><th>Points du mois</th><th>Prime</th><th>Revenu moyen</th></tr></thead>
+<tbody>
+<tr class="club"><td colspan="4">Starter club</td></tr>
+<tr><td><b>Partner</b></td><td>500 pts</td><td>4 %</td><td>48 €</td></tr>
+<tr><td><b>Junior Leader</b></td><td>1 500 pts</td><td>8 %</td><td>213 €</td></tr>
+<tr><td><b>Senior Leader</b></td><td>3 500 pts</td><td>12 %</td><td>418 €</td></tr>
+<tr><td><b>Team Leader</b></td><td>7 000 pts</td><td>16 %</td><td>779 €</td></tr>
+<tr class="club"><td colspan="4">Stone club</td></tr>
+<tr><td><b>Améthyste</b></td><td>15 000 pts</td><td colspan="2">jusqu'à 30 % de primes</td></tr>
+<tr><td><b>Onyx</b></td><td>25 000 pts</td><td></td><td>3 702 €</td></tr>
+<tr><td><b>Saphir</b></td><td>50 000 pts</td><td></td><td></td></tr>
+<tr><td><b>Emerald</b></td><td>100 000 pts</td><td></td><td>14 930 €</td></tr>
+<tr><td><b>Ruby</b></td><td>200 000 pts</td><td></td><td></td></tr>
+<tr><td><b>Diamond</b></td><td>400 000 pts</td><td></td><td>25 852 €</td></tr>
+</tbody></table></div>
+</div></section>
+
 <section class="green"><div class="in stack">
 <div class="center">
 <div class="eyebrow">Statut et cumul</div>
@@ -214,6 +283,32 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 <li><strong>Tu es indépendant(e)</strong><span>Tout ce que tu gagnes est pour toi, l'équipe ne prélève rien.</span></li>
 <li><strong>VDI ou auto-entrepreneur</strong><span>Inscription obligatoire via le site de l'INPI : gratuit, environ 48 h.</span></li>
 <li><strong>Cumul avec France Travail</strong><span>Possible, à condition de maintenir tes déclarations mensuelles.</span></li>
+</ol>
+</div></section>
+
+<section class="w"><div class="in stack">
+<div class="center">
+<div class="eyebrow">L'accompagnement</div>
+<h2>Accompagné(e) de A à Z</h2>
+</div>
+<div class="three">
+<div class="card"><div class="lbl">Chaque semaine</div><h3>Zoom équipe</h3><p>Le rendez-vous de l'équipe, avec le replay si tu ne peux pas être là.</p></div>
+<div class="card"><div class="lbl">En live et en replay</div><h3>Formations</h3><p>Pour maîtriser les produits, la vente et les réseaux sociaux, à ton rythme.</p></div>
+<div class="card"><div class="lbl">Ta boîte à outils</div><h3>Le système de formation</h3><p>Des visuels et des témoignages à poster, des formations pré-enregistrées et des scripts de vente.</p></div>
+<div class="card"><div class="lbl">Sur demande</div><h3>Coaching personnalisé</h3><p>Un accompagnement individuel quand tu en as besoin.</p></div>
+<div class="card"><div class="lbl">Chaque semaine</div><h3>Présentation d'opportunité</h3><p>Pour inviter tes proches à découvrir l'activité avec nous.</p></div>
+</div>
+</div></section>
+
+<section class="green"><div class="in stack">
+<div class="center">
+<div class="eyebrow">Comment démarrer</div>
+<h2>En 3 étapes</h2>
+</div>
+<ol class="steps">
+<li><strong>1. Inscription</strong><span>Tu rejoins Chogan en tant que distributeur(trice).</span></li>
+<li><strong>2. Formation</strong><span>Tu accèdes à nos formations gratuites pour maîtriser les produits et la vente.</span></li>
+<li><strong>3. Lancement</strong><span>Tu réalises tes premières ventes et tu perçois tes premières commissions dès la première semaine.</span></li>
 </ol>
 </div></section>
 
